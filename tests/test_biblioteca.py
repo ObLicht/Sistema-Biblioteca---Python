@@ -1,0 +1,5 @@
+"1.Cadastrar livro sem o ano -> resulta inválido"
+"2.Listar livros emprestados -> Nenhum livro emprestado"
+"3.Listar Usuários -> Nenhum usuário registrado"
+"4.Emprestar livro -> Tentativa para um livro que já está emprestado"
+"5.Remover livro -> Livro já foi removido"

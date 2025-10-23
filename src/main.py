@@ -15,23 +15,31 @@ def main():
     while True:
         exibir_menu()
         escolha = input("Escolha uma opção: ")
-
+        
         match escolha:
             case "1":
                 print("Cadastrar livro selecionado.")
+                adicionar_livro()
                 
             case "2":
                 print("Cadastrar usuário selecionado.")
+                adicionar_usuario() 
+
             case "3":
                 print("Emprestar livro selecionado.")
+                emprestar_livro()
             case "4":
                 print("Devolver livro selecionado.")
+                devolver_livro()
             case "5":
                 print("Listar livros disponíveis:")
+                listar_livros()
             case "6":
                 print("Listar livros emprestados:")
+                listar_emprestados()
             case "7":
                 print("Listar usuários:")
+                listar_usuarios()
             case "0":
                 print("Fim")
                 break

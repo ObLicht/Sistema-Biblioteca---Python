@@ -6,8 +6,9 @@ class Biblioteca:
         self.biblioteca = {
             "acervo": [],
             "emprestados": []
+            "usuarios": []
         }
-
+    
     def adicionar_livro(self, livro: Livro):
         self.biblioteca["acervo"].append(livro)
 
@@ -46,3 +47,24 @@ class Biblioteca:
                 print(f"- {livro}")
         else:
             print("Nenhum livro emprestado.")
+
+    def adicionar_usuario(self, usuario: Usuario):
+        if self.usuario not in usuarios:
+            self.biblioteca["usuarios"].append(usuario)
+            print("Usuário adicionado com sucesso!")
+        else:
+            print("Não foi possível adicionar o usuário, verifique se já existe")
+
+    def remover_usuario(self, usuario: Usuario):
+        if usuario in self.biblioteca["usuarios"]:
+            self.biblioteca["usuarios"].remove(usuario)
+        else:
+            print("Usuário não encontrado .")
+            
+    def listar_usuarios(self):
+        print("\nLista de Usuários:")
+        if self.biblioteca["usuarios"]:
+            for usuario in self.biblioteca["usuarios"]:
+                print(f"- {usuario}")
+        else:
+            print("Nenhum usuário encontrado.")

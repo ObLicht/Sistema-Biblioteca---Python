@@ -12,3 +12,5 @@ class Usuario:
         else:
             print("Nome inválido!")
             return False
+
+    
